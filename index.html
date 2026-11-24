@@ -56,7 +56,7 @@
       <section id="summary">
         <h2>Summary</h2>
         <p class="summary-text">
-          Software Engineer and Computational Scientist with a PhD in Applied Mathematics and 7+ years of experience designing high-performance computing systems, low-latency runtime components, and massive-scale simulation engines. Experienced in <strong>JAX/XLA runtime and ML infrastructure</strong> (data pipelines, embedding serving, distributed training at cross-datacenter scale), <strong>low-latency C++ systems and GPU acceleration</strong> (CUDA, XLA), and large-scale numerical solvers. Proven track record of optimizing core compute infrastructure to drive significant cost savings and throughput increases in production environments.
+          Software Engineer and Computational Scientist with a PhD in Applied Mathematics and 7+ years of experience designing high-performance computing systems, low-latency runtime components, and massive-scale simulation engines. Experienced in <strong>JAX/XLA runtime and ML infrastructure</strong> (TPU cluster orchestration on GKE, data pipelines, embedding serving, distributed training at cross-datacenter scale), <strong>low-latency C++ systems and GPU acceleration</strong> (CUDA, XLA), and large-scale numerical solvers. Proven track record of optimizing core compute infrastructure to drive significant cost savings and throughput increases in production environments.
         </p>
       </section>
 
@@ -70,6 +70,12 @@
           </div>
           <div class="role">Software Engineer – Machine Learning Infrastructure | Sunnyvale, CA</div>
           <ul>
+            <li>
+              <div class="category-title">TPU Cluster Orchestration (GKE)</div>
+              <ul class="exp-bullets">
+                <li>Designed and built a Go-based worker pool and resource manager bridging Google's internal cluster infrastructure (Borg) with Google Kubernetes Engine (GKE) via GKE-linked runners, dynamically launching and managing workers to run TPU training and inference workloads on internal fleet capacity through GKE. Adopted in production by <strong>hundreds of engineers across Google</strong> to relieve cloud TPU capacity bottlenecks.</li>
+              </ul>
+            </li>
             <li>
               <div class="category-title">Data Infrastructure (PyGrain &amp; JAX Data)</div>
               <ul class="exp-bullets">
@@ -149,6 +155,7 @@
           <h3>Languages</h3>
           <div class="skills-list">
             <span class="skill-tag">C++ (C++11/14/17/20)</span>
+            <span class="skill-tag">Go</span>
             <span class="skill-tag">CUDA</span>
             <span class="skill-tag">Python</span>
             <span class="skill-tag">Bash</span>
@@ -160,6 +167,7 @@
           <div class="skills-list">
             <span class="skill-tag">JAX</span>
             <span class="skill-tag">XLA (Accelerated Linear Algebra)</span>
+            <span class="skill-tag">Kubernetes / GKE</span>
             <span class="skill-tag">PyGrain</span>
             <span class="skill-tag">TPU/GPU Hardware Acceleration</span>
             <span class="skill-tag">MPI</span>
