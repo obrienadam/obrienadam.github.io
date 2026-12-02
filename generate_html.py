@@ -20,7 +20,7 @@ SUBTITLE     = "High-Performance Computing \u2022 Low-Latency ML Infrastructure 
 PDF_FILE     = "resume.pdf"
 PDF_DOWNLOAD = "Adam_OBrien_Resume.pdf"
 META_DESC    = (
-    f"Resume of {NAME} - Software Engineer specializing in "
+    f"Resume of {NAME} - Senior Software Engineer specializing in "
     "Machine Learning Infrastructure, JAX/XLA, and High-Performance Numerical Computing."
 )
 
